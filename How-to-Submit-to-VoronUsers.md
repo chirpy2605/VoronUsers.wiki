@@ -1,4 +1,4 @@
-# How to submit a Mod to VoronUsers
+# Introduction
 
 This page will give you the information on how to submit a modification to the VoronUsers GitHub repository, which will then also be listed on https://mods.vorondesign.com/
 
