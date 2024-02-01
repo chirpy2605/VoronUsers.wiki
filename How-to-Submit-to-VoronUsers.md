@@ -24,7 +24,11 @@ If you are familiar with GitHub, the following steps a required to submit a PR f
 
 Your PR will then be reviewed by the Voron Discord GitHubHelpers team where it will be checked for compliance and errors. They will co-ordinate with you for any updates to the PR that may be required or suggested. Once that process has been completed it will then be considered for approval by the Voron Crew.
 
-If you have _any_ questions about the PR processes or requirements, please ask in the [Voron Discord voronuser_mods](https://discord.com/channels/460117602945990666/635687829254701107) channel.
+You can make comments or post replies in your PR on GitHub:
+
+[Pull requests · VoronDesign/VoronUsers · GitHub](https://github.com/VoronDesign/VoronUsers/pulls)
+
+If you have any questions about the PR processes or requirements, please ask in the [Voron Discord voronuser_mods](https://discord.com/channels/460117602945990666/635687829254701107) channel.
 
 ## 2. New Users and GitHub Desktop
 
