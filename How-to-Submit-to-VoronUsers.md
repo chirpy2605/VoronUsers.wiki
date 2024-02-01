@@ -30,7 +30,7 @@ The easiest way to submit a mod to the VoronUsers GitHub repo is to use the [Git
 
 The following are the basic steps to do this. For more detailed explanation on how to use the GitHub Desktop, please read the [online help]([GitHub Desktop documentation - GitHub Docs](https://docs.github.com/en/desktop))
 
-The following is a step through guide for creating a copy (fork) of the VoronUsers repository (repo) to your online GitHub account. It will then explain creating a local copy of your fork (clone). Then it will explain how to create your mod within your own branch of your cloned fork. It will then take you through submitting your Pull Request (PR). This is the formal submission of your Mod to the VorunUsers repository for consideration.
+The following is a step by step guide for creating a copy (fork) of the VoronUsers repository (repo) to your online GitHub account. It will then explain creating a local copy of your fork (clone). Then it will explain how to create your mod within your own branch of your cloned fork. It will then take you through submitting your Pull Request (PR). This is the formal submission of your Mod to the VorunUsers repository for consideration.
 
 1. If you do not already have one, you will need to create an account on [GitHub](https://github.com/) which is free to use
 
@@ -46,7 +46,11 @@ Select the URL tab in "Clone a repository":
 
 ![](Images/clone.png)
 
-Enter the VoronUsers URL to the repository `https://github.com/VoronDesign/VoronUsers`, plus a suitable directory to store repositories locally. Then click "Clone"
+Enter the VoronUsers URL to the repository:
+
+`https://github.com/VoronDesign/VoronUsers`
+
+Select a suitable directory to store repositories locally. Then click "Clone"
 
 Note: The VoronUsers repository is quite large (10GB+) and you should store the files on a suitable volume:
 
@@ -82,7 +86,7 @@ The next screen will ask you how you are planning to use the forked repo. Select
 
 ![](Images/fork2.png)
 
-GitHub Desktop will then show you the forked repo in your Repository window. Now click in the "Current branch" window and click "Publish your branch" to push your branch of the forked repo to your GitHub account:
+GitHub Desktop will then show you the forked repo in your Repository window. Now click in the "Current branch" window and click "Publish your branch" to push your branch of the forked repo in your GitHub account:
 
 ![](Images/forkpublish.png)
 
@@ -92,8 +96,6 @@ Once done, click on the "Show in Explorer" button which will take you to the top
 
 You now need to follow the guidelines on creating a subdirectory. This should be your GitHub account name. Within that directory, follow the guidelines provided:
 
-provided:
-
 - [Mod Submission Rules · VoronDesign/VoronUsers Wiki · GitHub](https://github.com/VoronDesign/VoronUsers/wiki/Mod-Submission-Rules)
 
 - [How to build a metadata.yml file · VoronDesign/VoronUsers Wiki · GitHub](https://github.com/VoronDesign/VoronUsers/wiki/How-to-build-a-metadata.yml-file)
@@ -102,4 +104,26 @@ When you are happy that you have created your mod directory and files, go back i
 
 ![](Images/commit.png)
 
-Then push this branch to your GitHub fork of VoronUsers the same as you did 
+Then push this branch to your GitHub fork of VoronUsers. From the main screen:
+
+![](Images/pushorigin.png)
+
+You can repeat the process of making new commits to your local branch and pushing them to your GitHub fork of VoronUsers as many times as you want.
+
+When you are happy that everything in the Mod, the layout, the documentation, the CAD, etc is ready to be submitted, you can go ahead and submit your Mod by creating a Pull Request (PR). 
+
+Make sure you have pushed any outstanding commits from your branch to your GitHub fork of VoronUsers, then create the Pull Request:
+
+![](Images/pullpreview.png)
+
+This will then display your Mod branch that you are going to request to be pulled (Pull Request - PR) in to the official VoronUsers main repository. Click on "Create pull request":
+
+![](Images/pullrequest.png)
+
+You should then follow any further prompts as presented.
+
+Your PR will then be reviewed by the Voron Discord GitHubHelpers team where it will be checked for compliance and errors. They will co-ordinate with you for any updates to the PR that may be required or suggested.
+
+These updates can be made in your local branch and resubmitted to the official repo using GitHub Desktop with the details from above. Once that process has been completed it will then be considered for approval by the Voron Crew.
+
+If you have any questions about the PR processes or requirements, please ask in the [Voron Discord voronuser_mods](https://discord.com/channels/460117602945990666/635687829254701107) channel.
