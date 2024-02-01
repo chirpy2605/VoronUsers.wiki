@@ -1,6 +1,6 @@
 # Introduction
 
-This page will give give you the information needed on how to submit a modification to the VoronUsers GitHub repository, which will then also be listed on https://mods.vorondesign.com/
+This page will provide the information needed on how to submit a modification to the VoronUsers GitHub repository, which will then also be listed on https://mods.vorondesign.com/
 
 The following guide is provided for those familiar with GitHub as well as those that are new to GitHub and would like to use [GitHub Desktop](https://desktop.github.com/).
 
