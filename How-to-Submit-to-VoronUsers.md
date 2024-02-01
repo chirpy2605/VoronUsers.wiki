@@ -37,3 +37,69 @@ The following is a step through guide for creating a copy (fork) of the VoronUse
 2. Once you have created your account, you will need to download and install [GitHub Desktop](https://desktop.github.com/)
 
 3. Now that it is installed, login using your new GitHub credentials
+
+On the "Let's get started!" page select "Clone a repository from the Internet...":
+
+![](Images/gettingstartedpng.png)
+
+Select the URL tab in "Clone a repository":
+
+![](Images/clone.png)
+
+Enter the VoronUsers URL to the repository `https://github.com/VoronDesign/VoronUsers`, plus a suitable directory to store repositories locally. Then click "Clone"
+
+Note: The VoronUsers repository is quite large (10GB+) and you should store the files on a suitable volume:
+
+![](Images/cloneurl.png)
+
+The VoronUsers repository will then be cloned to your local system.
+
+Note: This can take quite some time (minutes) as the repository is large (10GB+):
+
+![](Images/cloning.png)
+
+When it has finished you will be presented with the standard GitHub Desktop screen:
+
+![](Images/cloned.png)
+
+Note that at the top it shows that your current branch is set to "main". You now need to create your own branch that you will be submitting to VoronUsers. Click on the "New branch" button:
+
+![](Images/branchmain.png)
+
+Then enter a name for your branch. This will be used as the title of your mod submission:
+
+![](Images/newbranch.png)
+
+Now that your branch has been created, you need to push it to your fork of the VoronUsers repo:
+
+![](Images/publishbranch.png)
+
+You will then be prompted to fork the VoronUsers repository to your GitHub account. Click "Fork this repository":
+
+![](Images/fork.png)
+
+The next screen will ask you how you are planning to use the forked repo. Select "To contribute to the parent project", then click "Continue":
+
+![](Images/fork2.png)
+
+GitHub Desktop will then show you the forked repo in your Repository window. Now click in the "Current branch" window and click "Publish your branch" to push your branch of the forked repo to your GitHub account:
+
+![](Images/forkpublish.png)
+
+Once done, click on the "Show in Explorer" button which will take you to the top of your local clone of the fork of the VoronUser. Click on "printer_mods":
+
+![](Images/directorypng.png)
+
+You now need to follow the guidelines on creating a subdirectory. This should be your GitHub account name. Within that directory, follow the guidelines provided:
+
+provided:
+
+- [Mod Submission Rules · VoronDesign/VoronUsers Wiki · GitHub](https://github.com/VoronDesign/VoronUsers/wiki/Mod-Submission-Rules)
+
+- [How to build a metadata.yml file · VoronDesign/VoronUsers Wiki · GitHub](https://github.com/VoronDesign/VoronUsers/wiki/How-to-build-a-metadata.yml-file)
+
+When you are happy that you have created your mod directory and files, go back in to GitHub Desktop and you should see a list of the files created/modified. Now commit the changes to your local branch:
+
+![](Images/commit.png)
+
+Then push this branch to your GitHub fork of VoronUsers the same as you did 
