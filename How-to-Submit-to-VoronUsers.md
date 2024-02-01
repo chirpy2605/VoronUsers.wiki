@@ -72,7 +72,7 @@ When it has finished you will be presented with the standard GitHub Desktop scre
 
 ![](Images/cloned.png)
 
-Note that at the top it shows that your Current branch is set to "main". You now need to create your own branch that you will be submitting to VoronUsers. Click on the "Current branch tab and then "New branch":
+Note that at the top it shows that your Current branch is set to "main". You now need to create your own branch that you will be submitting to VoronUsers. Click on the "Current branch"  tab and then "New branch":
 
 ![](Images/branchmain.png)
 
